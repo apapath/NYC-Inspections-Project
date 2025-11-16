@@ -101,7 +101,6 @@ The project is designed to answer key questions:
 - Table Creation.sql                                  – Script for defining tables  
 - Data Cleaning & Exploratory Analysis.sql            – Script for cleaning the dataset and running initial queries  
 - README.md                                           – Project guide
--.gitignore                                           – Ignore unnecessary files
 
 
 ## 🛠️ Tools & Data
