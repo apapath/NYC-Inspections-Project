@@ -1,4 +1,4 @@
-# NYC Restaurant Health Inspections Dashboard
+# NYC Restaurant Health Inspections Project
 
 **November 2025**
 
@@ -6,12 +6,7 @@
 
 Welcome to the **NYC Restaurant Health Inspections Dashboard**!
 
-This project looks at NYC restaurant health inspections from 2015 to 2025. It explores how scores, violations, and inspection activity have changed over time, and highlights differences across boroughs and cuisines. Using SQL for data preparation and Power BI for visualization, the report brings the data together in a clear way to show patterns in food safety and compliance.
-
-## 🙏 Project Credit 
-
-This project is based on the Restaurant Health Inspection Analysis – NYC project from Analyst Builder. 
-The business requirements and dataset were provided by Analyst Builder, with analysis and visualization implementation completed independently.
+The NYC Restaurant Health Inspections Project explores trends in restaurant inspections from 2015–2025. It examines inspection activity, grades, violations, and cuisine performance, revealing patterns across boroughs and food types. Using SQL and Power BI, the project combines data cleaning, analysis, and visualization to present a clear view of compliance and food safety in New York City.
 
 ## ⚠️ Disclaimer
 
@@ -19,45 +14,22 @@ This is a personal project created for educational and exploratory purposes. Fee
 
 ## 📝 Business Objectives
 
-The project is designed to answer key questions:
-
-### Inspection Activity
-
-- Which boroughs have the most inspections?
-- How does inspection volume vary across the city?
-
-### Grades & Scores
-
-- What is the overall grade distribution?
-- Are most restaurants compliant, or are there pockets of risk?
-- How do grades change over time?
-
-### Violations
-
-- What are the most common violations?
-- What percentage of violations are critical?
-- Are violations increasing or decreasing over time?
-
-### Cuisine Performance
-
-- Which cuisines perform worst on average inspection scores?
-- How do cuisine types compare against the citywide mean?
-
-### Geographic Risk
-
-- How does geography affect risk?
-- Which boroughs show the highest concentration of critical violations?
-
-### Trends Over Time
-
-- How have average scores and violations shifted year by year?
-- Do critical violations scale with inspection volume?
+- **Track** trends in inspection activity across NYC boroughs  
+- **Analyze** grades and compliance gaps in restaurants  
+- **Identify** common violations and critical risks  
+- **Compare** cuisine performance and geographic patterns
 
 ## 🎨 Features
 
-- **Interactive Filters:** Filters for borough, cuisine type, and date range.
-- **Visuals:** Borough inspection distribution, grade distribution chart, violation frequency chart, cuisine treemap (worst‑performing cuisines by score), map view of inspection hotspots, and line charts showing violations and grade trends over time.
-- **Risk Indicators:** Highlighting % of critical violations and cuisine risk clusters.
+- **Interactive Filters:** Borough, cuisine type, date range  
+- **Visuals:**  
+  - Borough inspection distribution  
+  - Grade distribution chart  
+  - Violation frequency chart  
+  - Cuisine treemap highlighting lowest scores  
+  - Map of inspection hotspots  
+  - Trend lines for grades and violations over time  
+- **Risk Indicators:** Highlight % of critical violations and cuisine risk clusters
 
 ## 💡 Key Insights
 
@@ -92,23 +64,20 @@ The project is designed to answer key questions:
    - Critical violations remain proportionate to total inspections, showing a stable rate over time.
    - Inspections rose sharply from 2021 onward. This may reflect resumed operations, improved data capture, or a deliberate push to expand oversight.
 
-
 ## 🗂️ Files Included
 
-- Restaurant Inspections Dashboard.pbix               – Power BI dashboard file
+- Restaurant Inspections Dashboard.pbix               – Power BI file
 - Restaurant Inspections Dashboard.png                – Image preview of the dashboard
 - Database Creation.sql                               – Script for creating the database schema  
 - Table Creation.sql                                  – Script for defining tables  
 - Data Cleaning & Exploratory Analysis.sql            – Script for cleaning the dataset and running initial queries  
 - README.md                                           – Project guide
 
-
 ## 🛠️ Tools & Data
 
-- Power BI for interactive dashboards and visualizations.
-- SQL for database creation, table setup, and data cleaning/exploratory analysis.
-- The dataset used for this project can be found here: https://www.analystbuilder.com/projects/restaurant-health-inspection-analysis-nyc-FhAOm
-
+- **SQL** – database creation, cleaning, exploratory analysis  
+- **Power BI** – visualization and interactive exploration  
+- **Dataset:** [DOHMH NYC Restaurant Inspection Results](https://data.cityofnewyork.us/Health/DOHMH-New-York-City-Restaurant-Inspection-Results/43nn-pn8j/about_data)
 
 ## 🚀 How to Explore  
 
